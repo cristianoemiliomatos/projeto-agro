@@ -1,0 +1,6 @@
+fastapi
+psycopg[binary]
+PyJWT
+python-dotenv
+python-multipart
+uvicorn
